@@ -1,25 +1,24 @@
-# MP Aghababa, PhD
+**MP Aghababa, PhD** · AI & Engineering Executive · Toronto, Canada
 
-**AI & Engineering Executive** · Toronto, Canada  
-[Applied AI research](https://github.com/MPAghababa/LLMs) · [LinkedIn](https://www.linkedin.com/in/mpaghababa/)
+**[Explore all six interactive projects](https://mpaghababa.github.io/LLMs/)** · [LinkedIn](https://www.linkedin.com/in/mpaghababa/)
 
-I build AI systems and the engineering teams that run them. Over the past **15+ years**, I’ve worked on decisions ranging from how much inventory a store needs to what an insurer should charge for a policy.
+I use these projects to test a decision at a time. What changed the answer? Did a more complex model earn its place? Which requirements should an optimizer be allowed to relax?
 
-At **Seismos**, I built the AI, Data and AI Product Engineering function from the ground up. I lead **six teams** through three managers. Our forecasting and optimization systems cut treatment operating costs by **30%+**, and our agentic AI platform serves **100+ customer tenants**.
+The demos run in your browser. Each source folder includes the original notebook and the code behind its interactive companion.
 
-At **Chubb Insurance**, I led six global teams working on automated premium pricing, personalized recommendations and underwriting. At **Walmart Global Tech**, I led four teams building distributed forecasting systems for **1.5 million active products**. We reduced e-commerce stockouts by **20%**.
+| Interactive demo | What I found | Code and methods |
+|---|---|---|
+| [Transformer Surgery](https://mpaghababa.github.io/LLMs/steering.html) | Across five prompts, retail steering cut mean sentence length from 23.9 to 19.7 words. Two saved CFO answers stayed identical. | [Activation steering](Transformer%20surgery/) |
+| [RAG Integrity Monitor](https://mpaghababa.github.io/LLMs/retrieval.html) | Two of three questions triggered alerts. Together, those two retrieved all three added passages in the saved simulation. | [Retrieval monitoring](RAG/) |
+| [Off Menu](https://mpaghababa.github.io/LLMs/off-menu.html) | On the same shortlist, both rankers found a later favourite for 6 of 192 reviewers. Popularity alone reached 9. | [Two-tower ranking](two_tower/) |
+| [Threadline](https://mpaghababa.github.io/LLMs/threadline.html) | One route crossed into a beach request. Another cited a conference record. Checking the product ID alone would miss the error. | [Graph retrieval](graph_rag/) |
+| [Night Shift](https://mpaghababa.github.io/LLMs/night-shift.html) | At 20 booked nights, losing four nights leaves gross revenue unchanged. Try three different assumptions about demand. | [Minimax regret](airbnb/) |
+| [The $500 Gap](https://mpaghababa.github.io/LLMs/the-500-gap.html) | Both sales were coded Partial. For Normal sales, the smallest changes were $500 more or 174 fewer square feet. | [Pareto optimization](real_estate/) |
 
-## Selected work
+## Using the repository
 
-| Project | Question I explored |
-| --- | --- |
-| [Transformer steering](https://github.com/MPAghababa/LLMs/tree/main/Transformer%20surgery) | Can I change how a model explains finance to an investor, an analyst or a CFO while keeping the prompt fixed? |
-| [Retrieval monitoring](https://github.com/MPAghababa/LLMs/tree/main/RAG) | When an answer changes, can I trace it back to the documents the model retrieved? |
-| [Off Menu](https://github.com/MPAghababa/LLMs/tree/main/two_tower) | When does a learned ranker earn its place over a simple text match? |
-| [The Lunch Vote](https://github.com/MPAghababa/lunch-vote) | What does a team give up to make lunch better for the person who loses every vote? |
+Open a project folder for its method, tests and reproduction instructions. The browser demos use saved outputs, local ranking or simulation. Re-running the original model notebooks may require additional packages, hardware or services.
 
-## Research and mentorship
+## AI learning guides
 
-As a full professor and R&D director, I led nine research units and supervised more than 60 graduate researchers. My work spans nonlinear control, optimization and machine learning.
-
-**120+ publications** · **5,000+ citations** · Ranked among the **world’s top 1% of scientists for nine consecutive years**
+Short, role-specific plans for [managers](AI%20Roadmap/Managers_final.pdf), [finance](AI%20Roadmap/Finance_final.pdf), [HR](AI%20Roadmap/HR_final.pdf), [marketing](AI%20Roadmap/Marketing_final.pdf) and [supply chain](AI%20Roadmap/Supply_final.pdf).
