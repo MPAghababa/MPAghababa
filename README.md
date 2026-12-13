@@ -15,6 +15,7 @@ At **Chubb Insurance**, I led six global teams working on automated premium pric
 | --- | --- |
 | [Transformer steering](https://github.com/MPAghababa/LLMs/tree/main/Transformer%20surgery) | Can I change how a model explains finance to an investor, an analyst or a CFO while keeping the prompt fixed? |
 | [Retrieval monitoring](https://github.com/MPAghababa/LLMs/tree/main/RAG) | When an answer changes, can I trace it back to the documents the model retrieved? |
+| [Off Menu](https://github.com/MPAghababa/LLMs/tree/main/two_tower) | When does a learned ranker earn its place over a simple text match? |
 | [The Lunch Vote](https://github.com/MPAghababa/lunch-vote) | What does a team give up to make lunch better for the person who loses every vote? |
 
 ## Research and mentorship
